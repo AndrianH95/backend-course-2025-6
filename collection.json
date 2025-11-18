@@ -1,0 +1,43 @@
+{
+	"info": {
+		"name": "Inventory API Lab 6",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "Get All Inventory",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3000/inventory",
+					"protocol": "http",
+					"host": ["localhost"],
+					"port": "3000",
+					"path": ["inventory"]
+				}
+			}
+		},
+		{
+			"name": "Register Item",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{ "key": "inventory_name", "value": "Laptop", "type": "text" },
+						{ "key": "description", "value": "Work laptop", "type": "text" }
+					]
+				},
+				"url": {
+					"raw": "http://localhost:3000/register",
+					"protocol": "http",
+					"host": ["localhost"],
+					"port": "3000",
+					"path": ["register"]
+				}
+			}
+		}
+	]
+}
